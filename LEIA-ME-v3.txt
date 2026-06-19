@@ -1,0 +1,46 @@
+================================================================================
+  CASTROX Optimizer v3.0.0 - CASTROX - DEV
+  100% Completo - Portatil para qualquer PC Windows 10/11
+================================================================================
+
+COMO USAR
+---------
+1. Execute INICIAR-CASTROX.bat (recomendado) ou CASTROX-Optimizer.exe como Admin
+2. No Dashboard, veja hardware detectado e perfil sugerido
+3. Escolha modo: Privacidade | Performance | Completo
+4. Clique OTIMIZAR - leia o relatorio pre-otimizacao antes de confirmar
+5. Reinicie o PC apos otimizar
+
+NOVIDADES v3
+------------
+- Backup completo (registry, servicos, hosts, tarefas, startup, firewall)
+- Relatorio pre-otimizacao antes de aplicar
+- Verificacao pos-aplicacao de tweaks
+- Modos: Privacidade / Performance / Completo
+- Firewall anti-telemetria + bloqueio hosts
+- Liberar RAM (standby list)
+- Perfis exportaveis/importaveis JSON
+- Pagina de Logs
+- Verificar atualizacoes
+- Deteccao Win10 vs Win11
+- Cancelamento de operacoes longas
+
+PASTAS
+------
+Backups:  C:\ProgramData\CASTROX-Backup\
+Logs:     C:\ProgramData\CASTROX-Backup\logs\
+Perfis:   C:\ProgramData\CASTROX-Backup\profiles\
+
+REVERTER
+--------
+Use "Reverter Backup" na barra inferior ou pagina Backup.
+
+REQUISITOS
+----------
+- Windows 10 ou 11 (64-bit)
+- Executar como Administrador
+- winget opcional (para remover bloatware)
+
+================================================================================
+  CASTROX - DEV | Otimizador profissional para desenvolvedores
+================================================================================
