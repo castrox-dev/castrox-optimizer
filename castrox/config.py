@@ -6,7 +6,7 @@ APP_NAME = "CASTROX Optimizer"
 APP_VERSION = "3.0.0"
 APP_AUTHOR = "CASTROX - DEV"
 APP_TAGLINE = "100% Completo - Qualquer PC"
-UPDATE_CHECK_URL = "https://api.github.com/repos/castrox/castrox-optimizer/releases/latest"
+UPDATE_CHECK_URL = "https://api.github.com/repos/castrox-dev/castrox-optimizer/releases/latest"
 
 _DATA_ROOT = os.environ.get("ProgramData", r"C:\ProgramData")
 BACKUP_DIR = os.path.join(_DATA_ROOT, "CASTROX-Backup")
