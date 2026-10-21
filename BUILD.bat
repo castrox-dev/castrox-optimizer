@@ -7,7 +7,7 @@ echo  ==================================
 echo.
 
 python make_icon.py 2>nul
-pyinstaller build.spec --noconfirm
+python -m PyInstaller build.spec --noconfirm
 if errorlevel 1 (
     echo ERRO no build!
     pause
